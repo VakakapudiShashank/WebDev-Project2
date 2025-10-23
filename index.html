@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Core Services</title>
+
+  <!-- General Sans Font -->
+  <link href="https://fonts.cdnfonts.com/css/general-sans" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'General Sans', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 60px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    /* -------- Header Section -------- */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 50px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .header-left {
+      max-width: 700px;
+    }
+
+    .header-left h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .header-left p {
+      color: #555;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .learn-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 10px;
+      font-weight: 500;
+      transition: 0.3s ease;
+      font-size: 1rem;
+      white-space: nowrap;
+    }
+
+    .learn-btn:hover {
+      background-color: #0056d6;
+      transform: translateY(-2px);
+    }
+
+    /* -------- Service Cards Section -------- */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .service-card {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      height: 370px;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: transform 0.4s ease;
+    }
+
+    .service-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .service-content {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 20px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent 60%);
+      color: #fff;
+      border-radius: 15px;
+    }
+
+    .service-content h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .service-content p {
+      font-size: 0.95rem;
+      color: #ddd;
+      line-height: 1.4;
+    }
+
+    .arrow-icon {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background-color: rgba(255,255,255,0.85);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.3rem;
+      color: #000;
+      transition: 0.3s ease;
+    }
+
+    .arrow-icon:hover {
+      background-color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .header-left h2 {
+        font-size: 2rem;
+      }
+
+      .header-left p {
+        font-size: 1rem;
+      }
+
+      .learn-btn {
+        align-self: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- Header Section -->
+    <div class="header">
+      <div class="header-left">
+        <h2>Our Core Services</h2>
+        <p>Unmatched Expertise in Aircraft Innovation, Maintenance, and Advanced Technology Solutions.</p>
+      </div>
+      <a href="#" class="learn-btn">Learn more →</a>
+    </div>
+
+    <!-- Service Cards -->
+    <div class="services">
+      <div class="service-card">
+        <img src="images/image1.jpeg" alt="Aircraft Manufacturing" />
+        <div class="arrow-icon">➜</div>
+        <div class="service-content">
+          <h3>Aircraft Manufacturing</h3>
+          <p>Crafting state-of-the-art airplanes designed for safety, efficiency, and innovation.</p>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/image2.jpeg" alt="Maintenance & Repair Services" />
+        <div class="arrow-icon">➜</div>
+        <div class="service-content">
+          <h3>Maintenance & Repair Services</h3>
+          <p>Comprehensive services, repairs, and regular servicing to keep your aircrafts in top-notch condition.</p>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/image3.jpeg" alt="Aviation Technology Solutions" />
+        <div class="arrow-icon">➜</div>
+        <div class="service-content">
+          <h3>Aviation Technology Solutions</h3>
+          <p>Empowering the future of aviation with AI systems, fuel-efficient technologies, and advanced avionics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
